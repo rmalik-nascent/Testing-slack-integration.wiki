@@ -21,18 +21,17 @@ This Google Apps Script automatically processes support emails sent to a dedicat
 
 Clients should follow this template when sending support requests:
 
-````````Brand: <Your Company Name>````````
-````````Impact:````````
-````````What does this defect or issue impact? (e.g., app crashing, data loss)````````
+Brand: <Your Company Name>
+Impact:
+What does this defect or issue impact? (e.g., app crashing, data loss)
 
-````````Description:````````
-````````Expected Behavior:````````
-````````Actual Behavior:````````
+Description:
+Expected Behavior:
+Actual Behavior:
 
-````````Steps to Reproduce:````````
-
-````````Evidence:````````
-````````Attach screenshots, logs, or files (optional)````````
+Steps to Reproduce:
+Evidence:
+Attach screenshots, logs, or files (optional)
 
 
 
