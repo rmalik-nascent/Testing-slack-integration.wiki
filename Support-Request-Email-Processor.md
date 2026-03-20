@@ -19,19 +19,26 @@ This Google Apps Script automatically processes support emails sent to a dedicat
 
 ## Email Template for Clients
 
-Clients should follow this template when sending support requests:
+Brand: Telus
 
-Brand: <Your Company Name>
-Impact:
-What does this defect or issue impact? (e.g., app crashing, data loss)
+Impact: [Describe the impact, e.g., revenue loss, user-facing issue]
+
+Priority: [High / Medium / Low]
 
 Description:
+[Brief summary of the issue]
+
 Expected Behavior:
+[What should happen if everything works correctly]
+
 Actual Behavior:
+[What is happening instead]
 
 Steps to Reproduce:
+[Step-by-step instructions to replicate the issue]
+
 Evidence:
-Attach screenshots, logs, or files (optional)
+[Attach screenshots, logs, or any relevant files (optional)]
 
 
 
