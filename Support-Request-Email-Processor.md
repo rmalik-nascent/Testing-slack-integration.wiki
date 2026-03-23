@@ -125,6 +125,6 @@ Client Email (REQUEST)
 # Client Email Workflow
 
 
-![Template Slack Flow-2026-03-23-194147](https://github.com/user-attachments/assets/0f62f6f5-c235-429f-a616-626d8439c7ab)
+![Template Slack Flow-2026-03-23-194147](https://raw.githubusercontent.com/rmalik-nascent/Testing-slack-integration/refs/heads/main/Template%20Slack%20Flow-2026-03-23-194147.svg)
 
 
