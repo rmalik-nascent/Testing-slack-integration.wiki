@@ -8,41 +8,31 @@ This Google Apps Script automatically processes support emails sent to a dedicat
 
 ## Features
 
-- ✅ Only processes emails with `REQUEST` in the subject  
-- ✅ Sends Slack notifications per client/brand  
+- ✅ Sends Slack notifications per client
 - ✅ Sends confirmation emails to the sender  
-- ✅ Optional GitHub issue creation per client  
-- ✅ Safe fallbacks for missing fields or attachments  
-- ✅ Avoids duplicate processing and loops  
+- ✅ GitHub issue creation per client  
+- ✅ Template parsing + fallback parsing works. 
+- ✅ All client emails processed; system emails skipped.
+- ✅ Attachments/images handled safely — can be sent in confirmation email or viewed via Gmail link.
+- ✅ Slack and GitHub messages include clean description and original email link.
+- ✅ Priority defaults to Medium if not provided.
 
 ---
 
 ## Email Template for Clients
 
-Brand: Telus
-
-Impact: [Describe the impact, e.g., revenue loss, user-facing issue]
-
-Priority: [High / Medium / Low]
+Client: <Your Company Name>
+Priority: <Low | Medium | High>
 
 Description:
-[Brief summary of the issue]
+<Provide full details of your request, issue, or help needed here>
 
-Expected Behavior:
-[What should happen if everything works correctly]
-
-Actual Behavior:
-[What is happening instead]
-
-Steps to Reproduce:
-[Step-by-step instructions to replicate the issue]
-
-Evidence:
-[Attach screenshots, logs, or any relevant files (optional)]
+Attachments (optional):
+<Attach files/images if needed>
 
 
 
-**Subject line:** Must include `REQUEST` (case-insensitive). Anything after `REQUEST` will be used as the ticket title.
+**Subject line:**. must not be empty
 
 **Example subjects:**  
 - `REQUEST - Cannot access project`  
@@ -125,9 +115,16 @@ Client Email (REQUEST)
         |
         +--> Slack Notification
         |
-        +--> (Optional) GitHub Issue
+        +--> GitHub Issue
         |
         +--> Confirmation Email to Client
         |
      Email marked as processed
+
+
+# Client Email Workflow
+
+
+![Template Slack Flow-2026-03-23-194147](https://github.com/user-attachments/assets/0f62f6f5-c235-429f-a616-626d8439c7ab)
+
 
